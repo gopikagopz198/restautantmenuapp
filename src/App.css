@@ -1,0 +1,7 @@
+.menu-img {
+  height: 400px;      /* Set equal height */
+  width: 500%;        /* Full card width */
+  object-fit: cover;  /* Crop nicely without stretch */
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
